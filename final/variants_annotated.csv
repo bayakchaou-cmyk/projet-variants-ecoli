@@ -1,0 +1,771 @@
+position,ref,alt,type,locus_tag,gene,product
+1521,C,T,SNP,ECB_00002,thrA,bifunctional aspartokinase I/homeserine dehydrogenase I
+1612,A,G,SNP,ECB_00002,thrA,bifunctional aspartokinase I/homeserine dehydrogenase I
+9092,A,G,SNP,ECB_00008,talB,transaldolase B
+9972,T,G,SNP,ECB_00010,yaaH,conserved inner membrane protein associated with acetate transport
+10563,G,A,SNP,,,
+16518,TCCCCCCC,TCCCCCCCC,indel,ECB_00016,insL-1,IS186 hypothetical protein
+22257,C,T,SNP,ECB_00022,ECB_00022,conserved hypothetical protein
+38971,A,G,SNP,,,
+42306,A,G,SNP,,,
+45277,A,G,SNP,ECB_00044,caiT,L-carnitine/gamma-butyrobetaine antiporter
+56613,C,G,SNP,ECB_00055,ksgA,dimethyladenosine transferase
+62118,A,G,SNP,ECB_00059,djlA,Dna-J like membrane chaperone protein
+64042,G,A,SNP,ECB_00061,hepA,ATP-dependent helicase HepA
+78808,C,T,SNP,ECB_00071,yabN,DNA-binding transcriptional regulator
+80113,A,G,SNP,,,
+81158,A,C,SNP,ECB_00072,setA,broad specificity sugar efflux system
+87462,A,G,SNP,ECB_00078,leuO,leucine transcriptional activator
+94370,A,G,SNP,ECB_00085,ftsI,transpeptidase involved in septal peptidoglycan synthesis (penicillin-binding protein 3)
+98286,C,T,SNP,ECB_00087,murF,UDP-N-acetylmuramoyl-tripeptide:D-alanyl-D- alanine ligase
+98404,G,A,SNP,ECB_00087,murF,UDP-N-acetylmuramoyl-tripeptide:D-alanyl-D- alanine ligase
+105581,G,A,SNP,ECB_00093,ddlB,D-alanylalanine synthetase
+124045,A,G,SNP,ECB_00111,aroP,aromatic amino acid transporter
+125741,T,C,SNP,,,
+140180,A,G,SNP,ECB_00122,cueO,multicopper oxidase (laccase)
+146944,T,C,SNP,ECB_00127,yadH,predicted transporter subunit: membrane component of ABC superfamily
+148134,AGGGG,AGGGGG,indel,ECB_00129,yadE,predicted polysaccharide deacetylase lipoprotein
+157998,GTTTTTTTTT,GTTTTTTTT,indel,ECB_00138,htrE,predicted outer membrane usher protein
+159875,A,G,SNP,,,
+166078,A,G,SNP,ECB_00147,hrpB,predicted ATP-dependent helicase
+171422,C,T,SNP,ECB_00149,fhuA,ferrichrome outer membrane transporter
+172553,CAA,CA,indel,ECB_00149,fhuA,ferrichrome outer membrane transporter
+175213,GAA,GA,indel,ECB_00152,fhuB,fused iron-hydroxamate transporter subunits of ABC superfamily: membrane components
+180502,C,T,SNP,,,
+184752,C,T,SNP,ECB_00160,degP,serine endoprotease (protease Do); membrane-associated
+189171,C,T,SNP,ECB_00165,glnD,PII uridylyl-transferase
+191724,C,T,SNP,ECB_00166,map,methionine aminopeptidase
+197681,CTTTTTTTT,CTTTTTTTTT,indel,,,
+213751,A,G,SNP,ECB_00184,ldcC,lysine decarboxylase 2; constitutive
+216480,C,T,SNP,,,
+228771,CGGGGG,CGGGGGG,indel,,,
+233686,CTTTTT,CTTTTTT,indel,ECB_00201,yafC,predicted DNA-binding transcriptional regulator
+235408,T,C,SNP,ECB_00203,yafE,predicted S-adenosyl-L-methionine-dependent methyltransferase
+235496,C,T,SNP,,,
+241885,G,A,SNP,ECB_00211,insB-2,IS1 protein InsB
+241950,T,A,SNP,ECB_00211,insB-2,IS1 protein InsB
+247796,T,C,SNP,ECB_00216,fadE,acyl-CoA dehydrogenase
+263235,G,T,SNP,ECB_00237,insB-3,IS1 protein InsB
+276145,C,T,SNP,ECB_00249,yagW,predicted receptor
+281923,G,T,SNP,,,
+294206,TGGGGGGG,TGGGGGGGGG,indel,,,
+299195,G,A,SNP,ECB_00267,betA,choline dehydrogenase
+306404,C,T,SNP,ECB_00272,yahB,predicted DNA-bindng transcriptional regulator
+326689,C,T,SNP,ECB_00289,prpE,predicted propionyl-CoA synthetase with ATPase domain
+337563,C,T,SNP,ECB_00298,lacZ,beta-D-galactosidase
+338770,T,C,SNP,ECB_00298,lacZ,beta-D-galactosidase
+352369,AGGGGGGGG,AGGGGGGGGG,indel,,,
+357611,T,C,SNP,,,
+360604,TGGGGGG,TGGGGGGG,indel,ECB_00321,yaiT,conserved hypothetical protein
+365047,A,G,SNP,ECB_00324,sbmA,predicted transporter
+369026,A,G,SNP,,,
+371056,G,T,SNP,ECB_00331,psiF,hypothetical protein
+373014,C,T,SNP,ECB_00333,proC,pyrroline-5-carboxylate reductase
+376267,G,A,SNP,,,
+377000,T,G,SNP,ECB_00340,insB-5,IS1 protein InsB
+388160,C,T,SNP,ECB_00349,brnQ,predicted branched chain amino acid transporter (LIV-II)
+398061,G,C,SNP,ECB_00357,secF,protein export protein SecF
+412637,C,T,SNP,ECB_00373,apbA,2-dehydropantoate 2-reductase
+417363,C,T,SNP,ECB_00378,ECB_00378,conserved hypothetical protein
+426451,A,G,SNP,ECB_00387,tig,trigger factor
+429704,TGGGGGGG,TGGGGGGGG,indel,ECB_00390,insL-2,putative transposase insL for insertion sequence IS186
+430835,C,T,SNP,,,
+433359,CTTTTTTT,CTTTTTTTT,indel,,,
+433561,C,T,SNP,ECB_00392,hupB,HU; DNA-binding transcriptional regulator; beta subunit
+447290,T,C,SNP,,,
+448431,A,G,SNP,ECB_00406,ybaZ,predicted methyltransferase
+449902,C,T,SNP,ECB_00408,ylaB,conserved inner membrane protein
+451177,CAAAAAAA,CAAAAAAAA,indel,ECB_00409,ylaC,predicted inner membrane protein
+461169,C,G,SNP,ECB_00416,kefA,fused conserved hypothetical protein
+462346,C,T,SNP,,,
+466727,G,A,SNP,ECB_00423,recR,recombination protein RecR
+473901,CCGC,CCGCGC,indel,ECB_00429,ybaL,predicted transporter with NAD(P)-binding Rossmann-fold domain
+480856,C,T,SNP,,,
+488116,A,G,SNP,ECB_00441,ybbL,predicted transporter subunit: ATP-binding component of ABC superfamily
+491445,C,T,SNP,ECB_00445,tesA,multifunctional acyl-CoA thioesterase I and protease I and lysophospholipase L1
+495557,A,G,SNP,ECB_00448,rhsD,rhsD element protein
+500697,C,T,SNP,ECB_00450,ylbH,conserved hypothetical protein; rhs-like protein
+511535,A,G,SNP,ECB_00462,allB,allantoinase
+511618,C,T,SNP,ECB_00462,allB,allantoinase
+522180,A,G,SNP,ECB_00470,ylbF,hypothetical protein
+619368,T,G,SNP,ECB_00571,insB-8,IS1 protein InsB
+621324,A,G,SNP,ECB_00574,ahpC,alkyl hydroperoxide reductase; C22 subunit
+622005,A,G,SNP,ECB_00575,ahpF,alkyl hydroperoxide reductase; F52a subunit; FAD/NAD(P)-binding
+630279,C,T,SNP,ECB_00583,citF,citrate lyase; citrate-ACP transferase (alpha) subunit
+631472,C,T,SNP,ECB_00583,citF,citrate lyase; citrate-ACP transferase (alpha) subunit
+634174,G,A,SNP,ECB_00587,insB-9,IS1 protein InsB
+634603,A,G,SNP,ECB_00588,insA-9,IS1 protein InsA
+635244,C,T,SNP,ECB_00589,citA,sensory histidine kinase in two-component regulatory system with citB
+636294,AGGGGG,AGGGGGGG,indel,ECB_00589,citA,sensory histidine kinase in two-component regulatory system with citB
+642275,A,G,SNP,ECB_00597,lipA,lipoyl synthase
+648692,C,T,SNP,ECB_00603,mrdB,cell wall shape-determining protein
+664684,GTTTT,GTTT,indel,,,
+668391,C,T,SNP,ECB_00623,gltI,glutamate and aspartate transporter subunit
+670500,C,T,SNP,ECB_00624,ECB_00624,conserved hypothetical protein
+679395,C,T,SNP,,,
+680606,G,A,SNP,ECB_00631,asnB,asparagine synthetase B
+683034,C,T,SNP,ECB_00633,nagC,DNA-binding transcriptional dual regulator; repressor of N-acetylglucosamine
+690853,A,G,SNP,ECB_00638,ybfM,predicted outer membrane porin
+692880,A,G,SNP,,,
+698396,A,G,SNP,ECB_00647,ybfGH,hypothetical protein
+703284,C,T,SNP,ECB_00651,kdpE,DNA-binding response regulator in two-component regulatory system with KdpD
+703730,C,T,SNP,ECB_00651,kdpE,DNA-binding response regulator in two-component regulatory system with KdpD
+706523,C,T,SNP,ECB_00653,kdpC,potassium-transporting ATPase subunit C
+708824,GTTTTTTT,GTTTTTT,indel,ECB_00654,kdpB,potassium-transporting ATPase subunit B
+710344,T,C,SNP,ECB_00655,kdpA,potassium-transporting ATPase subunit A
+712463,C,T,SNP,ECB_00658,rhsC,rhsC element core protein RshC
+713294,A,G,SNP,ECB_00658,rhsC,rhsC element core protein RshC
+721872,C,T,SNP,ECB_00669,ybgH,predicted transporter
+722645,T,C,SNP,ECB_00669,ybgH,predicted transporter
+723042,C,T,SNP,ECB_00669,ybgH,predicted transporter
+723449,T,C,SNP,,,
+730596,C,T,SNP,ECB_00678,ybgQ,predicted outer membrane protein
+731936,A,G,SNP,ECB_00678,ybgQ,predicted outer membrane protein
+734488,C,T,SNP,ECB_00680,gltA,citrate synthase
+734890,C,T,SNP,ECB_00680,gltA,citrate synthase
+735775,C,T,SNP,,,
+746323,C,T,SNP,ECB_00689,farR,DNA-binding transcriptional dual regulator; fatty-acyl-binding
+764493,C,T,SNP,ECB_00704,pnuC,predicted nicotinamide mononucleotide transporter
+765234,A,G,SNP,ECB_00705,ybgR,zinc transporter ZitB
+767233,C,T,SNP,ECB_00707,aroG,3-deoxy-D-arabino-heptulosonate-7-phosphate synthase; phenylalanine repressible
+767369,C,T,SNP,,,
+768258,T,C,SNP,,,
+771216,A,G,SNP,ECB_00711,galT,galactose-1-phosphate uridylyltransferase
+788390,T,C,SNP,ECB_00726,ECB_00726,integrase
+804446,C,T,SNP,ECB_00744,bioC,predicted methltransferase; enzyme of biotin synthesis
+817224,A,G,SNP,,,
+817276,C,T,SNP,ECB_00758,ybhQ,predicted inner membrane protein
+819594,A,G,SNP,ECB_00760,ybhS,predicted transporter subunit: membrane component of ABC superfamily
+821131,A,G,SNP,ECB_00761,ybhF,fused predicted transporter subunits of ABC superfamily: ATP-binding components
+822389,T,C,SNP,ECB_00762,ybhG,hypothetical protein
+828156,C,T,SNP,ECB_00767,ybiB,hypothetical protein
+829428,G,A,SNP,ECB_00768,ybiC,predicted dehydrogenase
+830245,C,T,SNP,,,
+830946,TGGGGG,TGGGGGG,indel,ECB_00770,ybiI,hypothetical protein
+831556,A,G,SNP,ECB_00771,ybiX,putative hydroxylase
+845650,G,A,SNP,,,
+849483,C,T,SNP,ECB_00787,ybiT,fused predicted transporter subunits of ABC superfamily: ATP-binding components
+863736,T,C,SNP,ECB_00798,yliC,predicted peptide transporter subunit: membrane component of ABC superfamily
+865093,A,G,SNP,ECB_00799,yliD,predicted peptide transporter subunit: membrane component of ABC superfamily
+878314,T,C,SNP,ECB_00811,ybjI,hypothetical protein
+879705,C,T,SNP,ECB_00812,ybjJ,predicted transporter
+887754,C,T,SNP,ECB_00825,ECB_00825,putative replication protein for prophage
+888061,C,T,SNP,ECB_00825,ECB_00825,putative replication protein for prophage
+890217,C,T,SNP,ECB_00830,ECB_00830,hypothetical protein
+894198,C,T,SNP,ECB_00833,ECB_00833,Terminase; ATPase subunit
+901822,TGGGGGG,TGGGGGGGG,indel,ECB_00845,ECB_00845,hypothetical protein
+904606,C,T,SNP,,,
+906793,C,T,SNP,,,
+914244,A,G,SNP,ECB_00862,potI,putrescine transporter subunit: membrane component of ABC superfamily
+917183,AGGGGGG,AGGGGGGG,indel,ECB_00865,artJ,arginine transporter subunit
+918446,A,G,SNP,ECB_00867,artQ,arginine transporter subunit
+920378,T,C,SNP,ECB_00869,artP,arginine transporter subunit
+934305,T,C,SNP,ECB_00881,ybjD,conserved hypothetical protein with nucleoside triphosphate hydrolase domain
+942624,C,T,SNP,,,
+942702,ACCCCCCC,ACCCCCCCC,indel,,,
+942774,AGGGGGGG,AGGGGGGGG,indel,,,
+943475,C,T,SNP,ECB_00888,infA,translation initiation factor IF-1
+946481,C,T,SNP,ECB_00891,cydD,fused cysteine transporter subunits of ABC superfamily: membrane component/ATP-binding component
+958894,C,T,SNP,ECB_00898,dmsA,dimethyl sulfoxide reductase; anaerobic; subunit A
+976463,C,T,SNP,ECB_00912,aroA,3-phosphoshikimate 1-carboxyvinyltransferase
+981097,A,G,SNP,ECB_00916,himD,integration host factor subunit beta
+983049,T,C,SNP,ECB_00917,ycaI,conserved inner membrane protein
+983164,G,A,SNP,ECB_00917,ycaI,conserved inner membrane protein
+993982,C,T,SNP,ECB_00928,mukB,cell division protein MukB
+997800,C,T,SNP,ECB_00928,mukB,cell division protein MukB
+998936,CGGGGGG,CGGGGGGG,indel,ECB_00929,ycbB,predicted carboxypeptidase
+1001295,A,G,SNP,ECB_00931,ycbL,predicted metal-binding enzyme
+1004451,A,G,SNP,,,
+1007295,G,A,SNP,ECB_00935,pncB,nicotinate phosphoribosyltransferase
+1012717,C,T,SNP,ECB_00939,ssuD,alkanesulfonate monooxygenase
+1018106,GAAAAAAAA,GAAAAAAA,indel,ECB_00944,ycbS,predicted outer membrane usher protein
+1019279,A,G,SNP,ECB_00945,ycbT,predicted fimbrial-like adhesin protein
+1019308,AGGGGGGG,AGGGGGG,indel,ECB_00945,ycbT,predicted fimbrial-like adhesin protein
+1021771,GTTTTTTTT,GTTTTTTTTTT,indel,,,
+1026088,A,G,SNP,ECB_00952,ycbY,predicted methyltransferase
+1032324,A,G,SNP,ECB_00956,ymbA,hypothetical protein
+1040240,C,T,SNP,ECB_00964,yccS,predicted inner membrane protein
+1046822,GAAAAAAAA,GAAAAAAA,indel,ECB_00971,yccW,predicted methyltransferase
+1060067,G,T,SNP,ECB_00984,yccC,cryptic autophosphorylating protein tyrosine kinase Etk
+1062285,GCCCCCCC,GCCCCCCCC,indel,ECB_00986,yccZ,predicted exopolysaccharide export protein
+1062372,C,T,SNP,ECB_00986,yccZ,predicted exopolysaccharide export protein
+1063259,A,G,SNP,ECB_00987,ymcA,hypothetical protein
+1065382,G,T,SNP,ECB_00988,ymcB,hypothetical protein
+1074239,T,C,SNP,ECB_00998,torR,DNA-binding response regulator in two-component regulatory system with TorS
+1082646,A,G,SNP,ECB_01005,agp,glucose-1-phosphatase/inositol phosphatase
+1082799,A,G,SNP,ECB_01005,agp,glucose-1-phosphatase/inositol phosphatase
+1085185,C,T,SNP,ECB_01009,ycdG,predicted transporter
+1096751,C,T,SNP,ECB_01018,putP,proline:sodium symporter
+1102367,C,T,SNP,,,
+1107611,C,T,SNP,ECB_01026,ycdS,predicted outer membrane protein
+1110744,G,A,SNP,ECB_01028,insF-1,putative transposase for IS3
+1112067,TCCCCCCC,TCCCCCCCCC,indel,,,
+1113198,A,G,SNP,ECB_01030,ycdW,2-ketoacid reductase
+1115003,C,G,SNP,ECB_01033,ycdZ,predicted inner membrane protein
+1115942,C,T,SNP,ECB_01034,csgG,outer membrane lipoprotein
+1115970,G,A,SNP,ECB_01034,csgG,outer membrane lipoprotein
+1116271,A,G,SNP,,,
+1118258,T,C,SNP,,,
+1122642,A,G,SNP,ECB_01044,mdoC,glucans biosynthesis protein
+1123337,G,A,SNP,ECB_01044,mdoC,glucans biosynthesis protein
+1133570,C,T,SNP,ECB_01053,yceJ,predicted cytochrome b561
+1141641,A,G,SNP,ECB_01064,mviM,predicted oxidoreductase with NAD(P)-binding Rossmann-fold domain
+1148998,A,G,SNP,ECB_01073,flgF,flagellar component of cell-proximal portion of basal-body rod
+1149234,C,T,SNP,,,
+1149407,A,G,SNP,ECB_01074,flgG,flagellar component of cell-distal portion of basal-body rod
+1149750,C,T,SNP,ECB_01074,flgG,flagellar component of cell-distal portion of basal-body rod
+1152346,C,T,SNP,ECB_01077,flgJ,flagellar biosynthesis protein FlgJ
+1152376,C,T,SNP,ECB_01077,flgJ,flagellar biosynthesis protein FlgJ
+1157397,A,G,SNP,ECB_01080,rne,fused ribonucleaseE: endoribonuclease/RNA-binding protein/RNA degradosome binding protein
+1166055,TGGGGGG,TGGGGGGG,indel,,,
+1166938,C,T,SNP,ECB_01091,fabF,3-oxoacyl-(acyl carrier protein) synthase
+1169251,A,G,SNP,ECB_01093,yceG,predicted aminodeoxychorismate lyase
+1170638,A,G,SNP,ECB_01095,holB,DNA polymerase III subunit delta'
+1171113,C,T,SNP,ECB_01095,holB,DNA polymerase III subunit delta'
+1172377,TCCCCCC,TCCCCCCCCC,indel,,,
+1174705,G,A,SNP,ECB_01098,fhuE,ferric-rhodotorulic acid outer membrane transporter
+1186699,C,T,SNP,ECB_01110,mfd,transcription-repair coupling factor
+1192913,T,C,SNP,ECB_01114,ycfW,outer membrane-specific lipoprotein transporter subunit
+1193219,A,G,SNP,,,
+1218136,A,G,SNP,ECB_01143,ycgG,conserved inner membrane protein
+1227598,C,T,SNP,ECB_01153,ycgK,hypothetical protein
+1238938,A,G,SNP,ECB_01164,dadA,D-amino acid dehydrogenase small subunit
+1248603,C,T,SNP,ECB_01173,dhaM,fused predicted dihydroxyacetone-specific PTS enzymes: HPr component/EI component
+1256283,TCCCCC,TCCCCCC,indel,,,
+1272099,A,G,SNP,,,
+1276684,A,G,SNP,ECB_01200,narX,sensory histidine kinase in two-component regulatory system with NarL
+1294860,A,G,SNP,ECB_01215,adhE,fused acetaldehyde-CoA dehydrogenase/iron-dependent alcohol dehydrogenase/pyruvate-formate lyase deactivase
+1295877,A,G,SNP,ECB_01215,adhE,fused acetaldehyde-CoA dehydrogenase/iron-dependent alcohol dehydrogenase/pyruvate-formate lyase deactivase
+1305452,C,T,SNP,ECB_01223,cls,cardiolipin synthetase
+1307171,T,C,SNP,ECB_01224,kch,voltage-gated potassium channel
+1322001,A,G,SNP,ECB_01241,yciO,hypothetical protein
+1324501,C,T,SNP,,,
+1328687,C,T,SNP,ECB_01248,sohB,predicted inner membrane peptidase
+1329354,G,A,SNP,,,
+1330360,C,T,SNP,ECB_01250,topA,DNA topoisomerase I
+1331794,C,A,SNP,ECB_01250,topA,DNA topoisomerase I
+1336067,G,A,SNP,ECB_01253,acnA,aconitate hydratase
+1339424,A,G,SNP,ECB_01257,yciM,hypothetical protein
+1349558,AGGGGGGG,AGGGGGG,indel,,,
+1357824,C,T,SNP,,,
+1364103,C,T,SNP,ECB_01279,goaG,GABA aminotransferase; PLP-dependent
+1373806,A,G,SNP,ECB_01290,ycjQ,predicted oxidoreductase; Zn-dependent and NAD(P)-binding
+1374685,G,A,SNP,ECB_01291,ycjR,predicted enzyme
+1392780,G,A,SNP,ECB_01307,mppA,murein tripeptide (L-ala-gamma-D-glutamyl-meso-DAP) transporter subunit
+1404452,A,G,SNP,ECB_01318,ydaM,predicted diguanylate cyclase; GGDEF domain signalling protein
+1407377,C,T,SNP,ECB_01320,dbpA,ATP-dependent RNA helicase; specific for 23S rRNA
+1414361,C,T,SNP,ECB_01327,recE,exonuclease VIII; 5' -> 3' specific dsDNA exonuclease
+1424975,GCCCCCC,GCCCCCCC,indel,ECB_01345,pinR,predicted site-specific recombinase
+1425273,T,C,SNP,ECB_01345,pinR,predicted site-specific recombinase
+1426142,A,G,SNP,,,
+1426401,ATTTTTTTTT,ATTTTTTTT,indel,,,
+1428828,CTTTTTTTTT,CTTTTTTTT,indel,,,
+1439576,AGGGGG,AGGGGGG,indel,ECB_01357,feaB,phenylacetaldehyde dehydrogenase
+1465314,G,A,SNP,,,
+1470490,ATTTTTTTT,ATTTTTTT,indel,ECB_01385,ydcK,predicted enzyme
+1494411,T,C,SNP,ECB_01409,yncE,hypothetical protein
+1499286,C,T,SNP,ECB_01413,ECB_01413,conserved hypothetical protein
+1503556,A,G,SNP,ECB_01414,rhsE,rhsE element core protein RshE
+1506624,C,T,SNP,ECB_01418,ydcC,hypothetical protein
+1511178,C,T,SNP,ECB_01424,narW,nitrate reductase 2 (NRZ); delta subunit (assembly subunit)
+1514507,G,A,SNP,ECB_01426,narZ,nitrate reductase 2 (NRZ); alpha subunit
+1522006,C,T,SNP,ECB_01432,fdnG,formate dehydrogenase-N; alpha subunit; nitrate-inducible
+1532269,C,T,SNP,ECB_01442,yddP,D-ala-D-ala transporter subunit
+1533135,A,G,SNP,ECB_01443,yddQ,D-ala-D-ala transporter subunit
+1538688,G,A,SNP,ECB_01447,dos,cAMP phosphodiesterase; heme-regulated
+1545254,C,T,SNP,ECB_01451,gadB,glutamate decarboxylase B; PLP-dependent
+1554433,A,G,SNP,ECB_01455,ydeM,hypothetical protein
+1561513,A,G,SNP,ECB_01460,ydeQ,predicted fimbrial-like adhesin protein
+1566509,C,T,SNP,,,
+1583771,T,C,SNP,ECB_01484,yneK,hypothetical protein
+1587505,C,T,SNP,ECB_01490,marA,DNA-binding transcriptional dual activator of multiple antibiotic resistance
+1588307,G,A,SNP,ECB_01492,eamA,cysteine and O-acetyl-L-serine efflux system
+1588640,C,T,SNP,ECB_01492,eamA,cysteine and O-acetyl-L-serine efflux system
+1591928,G,A,SNP,ECB_01495,ydeI,hypothetical protein
+1592323,G,A,SNP,,,
+1596202,C,T,SNP,ECB_01499,ydfH,predicted DNA-binding transcriptional regulator
+1606062,GCCCCCC,GCCCCCCC,indel,ECB_01509,lomR,predicted protein
+1607915,ATT,AT,indel,ECB_01510,ECB_01510,putative tail component of prophage
+1608116,G,A,SNP,ECB_01511,insE-3,putative transposase-related protein
+1616943,C,T,SNP,,,
+1619798,G,A,SNP,,,
+1621317,C,T,SNP,,,
+1633588,T,C,SNP,ECB_01553,speG,spermidine N1-acetyltransferase
+1644789,C,T,SNP,ECB_01563,mlc,DNA-binding transcriptional repressor
+1651844,TCCCCCC,TCCCCCCC,indel,ECB_01570,ydgG,predicted inner membrane protein
+1653956,C,T,SNP,ECB_01572,pntA,NAD(P) transhydrogenase subunit alpha
+1655572,G,A,SNP,,,
+1678399,C,T,SNP,ECB_01591,malY,bifunctional beta-cystathionase; PLP-dependent/ regulator of maltose regulon
+1684715,G,A,SNP,ECB_01599,rnfC,electron transport complex protein RnfC
+1690648,T,C,SNP,ECB_01604,ydgR,putative tripeptide transporter permease
+1695028,C,T,SNP,ECB_01608,pdxH,pyridoxamine 5'-phosphate oxidase
+1695658,C,T,SNP,,,
+1699806,CATGATGATGATGAT,CATGATGATGAT,indel,ECB_01615,ydhK,conserved inner membrane protein
+1700108,G,A,SNP,ECB_01615,ydhK,conserved inner membrane protein
+1704682,CGGGGGG,CGGGGGGG,indel,ECB_01620,nemA,N-ethylmaleimide reductase; FMN-linked
+1706889,G,A,SNP,ECB_01623,lhr,predicted ATP-dependent helicase
+1707832,G,A,SNP,ECB_01623,lhr,predicted ATP-dependent helicase
+1707992,T,C,SNP,ECB_01623,lhr,predicted ATP-dependent helicase
+1714708,T,C,SNP,,,
+1717659,C,A,SNP,ECB_01631,ydhC,predicted transporter
+1719003,TAAAAAA,TAAAAA,indel,ECB_01632,cfa,cyclopropane fatty acyl phospholipid synthase (unsaturated-phospholipid methyltransferase)
+1722253,T,C,SNP,ECB_01635,ydhQ,hypothetical protein
+1728925,G,A,SNP,ECB_01641,ydhW,hypothetical protein
+1733343,G,A,SNP,ECB_01645,pykF,pyruvate kinase
+1733601,G,A,SNP,ECB_01645,pykF,pyruvate kinase
+1735484,G,A,SNP,ECB_01647,ynhG,hypothetical protein
+1736604,G,A,SNP,ECB_01649,sufS,selenocysteine lyase
+1742530,G,A,SNP,ECB_01655,ydiI,hypothetical protein
+1746738,TGGGGGGG,TGGGGGGGG,indel,ECB_01657,ydiK,predicted inner membrane protein
+1748882,G,A,SNP,,,
+1750039,T,C,SNP,ECB_01660,ydiN,predicted transporter
+1750149,C,T,SNP,ECB_01660,ydiN,predicted transporter
+1766706,G,A,SNP,ECB_01673,aroH,3-deoxy-D-arabino-heptulosonate-7-phosphate synthase; tryptophan repressible
+1780813,A,G,SNP,,,
+1791609,ACCCC,ACCCCC,indel,ECB_01701,katE,hydroperoxidase HPII(III) (catalase)
+1798872,G,A,SNP,ECB_01707,celA,N;N'-diacetylchitobiose-specific enzyme IIB component of PTS
+1805276,C,T,SNP,ECB_01714,astB,succinylarginine dihydrolase
+1817707,C,T,SNP,ECB_01726,ynjE,predicted thiosulfate sulfur transferase
+1818501,G,A,SNP,ECB_01727,ynjF,predicted phosphatidyl transferase; inner membrane protein
+1822147,CAAAAAAAA,CAAAAAAA,indel,,,
+1822930,A,G,SNP,ECB_01732,topB,DNA topoisomerase III
+1838393,A,G,SNP,ECB_01745,ydjL,predicted oxidoreductase; Zn-dependent and NAD(P)-binding
+1851417,GCCCCC,GCCCCCC,indel,,,
+1854798,C,T,SNP,,,
+1858196,TCCCCCCC,TCCCCCCCC,indel,ECB_01767,insL-4,putative transposase insL for insertion sequence IS186
+1866593,CAAAAAAAA,CAAAAAAA,indel,,,
+1876656,C,G,SNP,ECB_01784,sdaA,L-serine deaminase I
+1882713,G,A,SNP,ECB_01789,manZ,mannose-specific enzyme IID component of PTS
+1885487,G,A,SNP,ECB_01792,rrmA,23S rRNA m1G745 methyltransferase
+1885847,G,A,SNP,ECB_01793,cspC,stress protein; member of the CspA-family
+1886285,CTTTTTTT,CTTTTTT,indel,,,
+1889404,G,A,SNP,ECB_01799,yebQ,predicted transporter
+1895196,T,C,SNP,ECB_01804,yebS,conserved inner membrane protein
+1900282,T,C,SNP,,,
+1902731,A,G,SNP,ECB_01811,yebZ,predicted inner membrane protein
+1910193,G,A,SNP,ECB_01820,purT,phosphoribosylglycinamide formyltransferase 2
+1917089,T,C,SNP,ECB_01825,pykA,pyruvate kinase
+1936045,T,C,SNP,ECB_01844,torY,TMAO reductase III (TorYZ); cytochrome c-type subunit
+1937932,GCCCCCC,GCCCCCCC,indel,,,
+1947570,T,C,SNP,ECB_01855,cheR,chemotaxis regulator; protein-glutamate methyltransferase
+1948732,A,G,SNP,ECB_01856,tap,methyl-accepting protein IV
+1953772,G,A,SNP,ECB_01859,cheA,fused chemotactic sensory histidine kinase in two-component regulatory system with CheB and CheY: sensory histidine kinase/signal sensing protein
+1953970,G,A,SNP,ECB_01859,cheA,fused chemotactic sensory histidine kinase in two-component regulatory system with CheB and CheY: sensory histidine kinase/signal sensing protein
+1960058,C,A,SNP,ECB_01866,otsB,trehalose-6-phosphate phosphatase; biosynthetic
+1960359,G,A,SNP,ECB_01866,otsB,trehalose-6-phosphate phosphatase; biosynthetic
+1969741,CAAAAAAA,CAAAAAAAA,indel,,,
+1976788,G,A,SNP,ECB_01884,yedW,predicted DNA-binding response regulator in two-component system with YedV
+1993260,TCCCCCC,TCCCCCCC,indel,ECB_01894,amn,AMP nucleosidase
+1995668,ACCCCCCCC,ACCCCCCC,indel,,,
+2007560,GCCCCCCC,GCCCCCC,indel,ECB_01906,ECB_01906,conserved hypothetical protein
+2007865,T,C,SNP,ECB_01906,ECB_01906,conserved hypothetical protein
+2009215,A,G,SNP,,,
+2012737,T,C,SNP,ECB_01913,dacD,D-alanyl-D-alanine carboxypeptidase (penicillin-binding protein 6b)
+2017723,TGGGGGGG,TGGGGGGGG,indel,,,
+2018664,G,A,SNP,ECB_01918,yeeY,predicted DNA-binding transcriptional regulator
+2021697,T,C,SNP,ECB_01922,hisD,histidinol dehydrogenase
+2075053,G,A,SNP,ECB_01971,dcd,deoxycytidine triphosphate deaminase
+2084671,C,T,SNP,ECB_01977,yegK,hypothetical protein
+2131457,CAAAAAAAAA,CAAAAAAAA,indel,,,
+2131844,C,A,SNP,ECB_02025,fbaB,fructose-bisphosphate aldolase
+2132237,C,T,SNP,ECB_02025,fbaB,fructose-bisphosphate aldolase
+2135132,T,C,SNP,ECB_02027,yegU,predicted hydrolase
+2162780,T,C,SNP,ECB_02052,yehR,hypothetical protein
+2166182,G,A,SNP,ECB_02056,yehV,DNA-binding transcriptional regulator
+2167011,T,C,SNP,ECB_02058,yehW,predicted transporter subunit: membrane component of ABC superfamily
+2188152,G,A,SNP,ECB_02077,mglC,beta-methylgalactoside transporter inner membrane component
+2190388,TCCCCC,TCCCCCC,indel,ECB_02078,mglA,fused methyl-galactoside transporter subunits of ABC superfamily: ATP-binding components
+2191094,G,A,SNP,ECB_02079,mglB,methyl-galactoside transporter subunit
+2195248,TCCCCCCCCC,TCCCCCCCCCC,indel,ECB_02083,yeiG,predicted esterase
+2196365,T,C,SNP,ECB_02084,cirA,ferric iron-catecholate outer membrane transporter
+2197386,C,T,SNP,ECB_02084,cirA,ferric iron-catecholate outer membrane transporter
+2198299,A,G,SNP,,,
+2200070,G,A,SNP,ECB_02086,yeiE,predicted DNA-binding transcriptional regulator
+2207851,G,A,SNP,ECB_02093,yeiM,predicted nucleoside transporter
+2216447,C,T,SNP,ECB_02100,yeiW,hypothetical protein
+2221597,G,A,SNP,ECB_02105,spr,predicted peptidase; outer membrane lipoprotein
+2222769,G,A,SNP,ECB_02106,rtn,hypothetical protein
+2230442,G,A,SNP,ECB_02112,bcr,bicyclomycin/multidrug efflux system
+2235030,C,T,SNP,ECB_02116,yejK,nucleoid-associated protein NdpA
+2247096,TCCCCCCC,TCCCCCCCCCC,indel,ECB_02128,ccmA,heme exporter subunit
+2248449,G,A,SNP,ECB_02130,napB,nitrate reductase; small; cytochrome C550 subunit; periplasmic
+2265986,G,A,SNP,ECB_02145,rcsC,hybrid sensory kinase in two-component regulatory system with RcsB and YojN
+2269443,TAAAA,TAAA,indel,ECB_02147,atoC,fused response regulator of ato operon; in two-component system with AtoS: response regulator/sigma54 interaction protein
+2271283,A,G,SNP,ECB_02149,atoA,acetyl-CoA:acetoacetyl-CoA transferase; beta subunit
+2275388,G,A,SNP,ECB_02153,yfaQ,hypothetical protein
+2277269,C,T,SNP,ECB_02154,yfaS,putative membrane protein
+2283856,A,G,SNP,ECB_02157,gyrA,DNA gyrase subunit A
+2288549,A,G,SNP,ECB_02159,yfaL,adhesin
+2288867,GCCCCC,GCCCCCC,indel,ECB_02159,yfaL,adhesin
+2290361,C,T,SNP,ECB_02159,yfaL,adhesin
+2293568,G,A,SNP,ECB_02160,nrdA,ribonucleotide-diphosphate reductase alpha subunit
+2299913,GTT,GTTT,indel,ECB_02167,glpA,sn-glycerol-3-phosphate dehydrogenase (anaerobic); large subunit; FAD/NAD(P)-binding
+2304987,G,T,SNP,ECB_02171,yfaU,predicted 2;4-dihydroxyhept-2-ene-1;7-dioic acid aldolase
+2316485,C,T,SNP,ECB_02181,yfbG,hypothetical protein
+2319260,G,A,SNP,ECB_02184,yfbW,hypothetical protein
+2321769,G,A,SNP,ECB_02188,menC,O-succinylbenzoate synthase
+2333538,AT,ATT,indel,,,
+2346387,C,T,SNP,ECB_02211,nuoC,NADH:ubiquinone oxidoreductase; chain C;D
+2348395,G,A,SNP,ECB_02213,nuoA,NADH dehydrogenase subunit A
+2351655,T,C,SNP,ECB_02215,yfbQ,aspartate aminotransferase
+2358817,G,A,SNP,ECB_02222,pta,phosphate acetyltransferase
+2363952,G,A,SNP,ECB_02226,yfcF,predicted enzyme
+2373908,CAAAAAA,CAAAAAAA,indel,ECB_02238,cvpA,membrane protein required for colicin V production
+2374708,G,A,SNP,ECB_02239,dedD,hypothetical protein
+2379466,T,C,SNP,ECB_02244,usg,hypothetical protein
+2389645,G,A,SNP,ECB_02253,mepA,penicillin-insensitive murein endopeptidase
+2389878,G,T,SNP,ECB_02253,mepA,penicillin-insensitive murein endopeptidase
+2393070,A,G,SNP,ECB_02257,yfcO,hypothetical protein
+2401038,GTTTTTT,GTTTTTTT,indel,ECB_02265,yfcX,fused enoyl-CoA hydratase and epimerase and isomerase/3-hydroxyacyl-CoA dehydrogenase
+2406239,G,A,SNP,ECB_02268,fadL,long-chain fatty acid outer membrane transporter
+2406546,ACCCCCCC,ACCCCCCCC,indel,,,
+2407948,A,T,SNP,ECB_02270,insB-18,IS1 protein InsB
+2412327,C,T,SNP,ECB_02275,dsdX,predicted transporter
+2412783,T,C,SNP,ECB_02275,dsdX,predicted transporter
+2424819,A,G,SNP,ECB_02283,yfdU,hypothetical protein
+2427998,T,C,SNP,ECB_02285,yfdX,hypothetical protein
+2430565,G,A,SNP,ECB_02288,ddg,lipid A biosynthesis palmitoleoyl acyltransferase
+2433061,G,A,SNP,ECB_02290,ypdA,predicted sensory kinase in two-component system with YpdB
+2440555,A,G,SNP,ECB_02295,ypdF,predicted peptidase
+2445090,GCCCCCCC,GCCCCCC,indel,ECB_02299,yfeO,hypothetical protein
+2446984,A,C,SNP,,,
+2450517,G,A,SNP,ECB_02303,yfeA,predicted diguanylate cyclase
+2452375,G,A,SNP,ECB_02306,gltX,glutamyl-tRNA synthetase
+2457654,G,A,SNP,ECB_02311,ligA,NAD-dependent DNA ligase LigA
+2483043,G,A,SNP,ECB_02338,yffI,predicted carboxysome structural protein with predicted role in ethanolamine utilization
+2484358,T,C,SNP,ECB_02340,eutC,ethanolamine ammonia-lyase small subunit
+2484978,G,A,SNP,ECB_02341,eutB,ethanolamine ammonia-lyase; large subunit; heavy chain
+2491484,G,A,SNP,ECB_02346,eutE,predicted aldehyde dehydrogenase; ethanolamine utilization protein
+2493004,G,A,SNP,ECB_02348,cchA,predicted carboxysome structural protein; ethanolamine utilization protein
+2493247,GCCCC,GCCCCC,indel,ECB_02348,cchA,predicted carboxysome structural protein; ethanolamine utilization protein
+2493463,G,A,SNP,ECB_02349,eutI,predicted phosphotransacetylase subunit
+2499317,C,T,SNP,,,
+2517303,G,A,SNP,ECB_02367,ypfJ,hypothetical protein
+2523314,G,A,SNP,ECB_02374,hyfB,NADH dehydrogenase subunit N
+2524481,G,A,SNP,ECB_02374,hyfB,NADH dehydrogenase subunit N
+2540524,T,C,SNP,ECB_02389,uraA,uracil transporter
+2542070,G,A,SNP,ECB_02391,purM,phosphoribosylaminoimidazole synthetase
+2545772,T,C,SNP,ECB_02393,ppk,polyphosphate kinase
+2558409,G,A,SNP,ECB_02404,yfgL,protein assembly complex; lipoprotein component
+2567577,A,G,SNP,ECB_02411,pbpC,fused transglycosylase/transpeptidase
+2569859,A,G,SNP,ECB_02412,yfhM,hypothetical protein
+2570083,G,A,SNP,ECB_02412,yfhM,hypothetical protein
+2576255,G,A,SNP,ECB_02415,pepB,aminopeptidase B
+2578814,G,A,SNP,ECB_02418,hscA,chaperone protein HscA
+2583071,G,A,SNP,,,
+2585563,G,A,SNP,ECB_02426,yfhR,predicted peptidase
+2590715,G,A,SNP,ECB_02430,hcaE,3-phenylpropionate dioxygenase; large (alpha) subunit
+2594448,T,C,SNP,ECB_02435,yphA,predicted inner membrane protein
+2597401,G,T,SNP,ECB_02438,yphD,predicted sugar transporter subunit: membrane component of ABC superfamily
+2598446,G,A,SNP,ECB_02439,yphE,fused predicted sugar transporter subunits of ABC superfamily: ATP-binding components
+2598869,G,A,SNP,ECB_02439,yphE,fused predicted sugar transporter subunits of ABC superfamily: ATP-binding components
+2603140,G,A,SNP,ECB_02441,yphG,hypothetical protein
+2607090,G,A,SNP,ECB_02444,hmpA,fused nitric oxide dioxygenase/dihydropteridine reductase 2
+2611312,CT,C,indel,ECB_02448,yfhK,predicted sensory kinase in two-component system
+2616295,AGGGGGGG,AGGGGGGGG,indel,,,
+2616662,A,G,SNP,,,
+2616778,G,A,SNP,,,
+2618472,G,T,SNP,ECB_02452,insB-19,IS1 protein InsB
+2629794,T,C,SNP,ECB_02465,rseB,periplasmic negative regulator of sigmaE
+2639449,G,A,SNP,ECB_02475,yfiF,predicted methyltransferase
+2647160,GCCCCC,GCCCCCC,indel,ECB_02481,kgtP,alpha-ketoglutarate transporter
+2654896,G,A,SNP,ECB_02482,clpB,protein disaggregation chaperone
+2655111,T,C,SNP,ECB_02482,clpB,protein disaggregation chaperone
+2658918,T,C,SNP,,,
+2659827,T,C,SNP,ECB_02488,pheA,fused chorismate mutase P/prephenate dehydratase
+2663511,T,C,SNP,ECB_02492,yfiR,hypothetical protein
+2664660,A,C,SNP,ECB_02493,yfiN,predicted diguanylate cyclase
+2665639,A,T,SNP,ECB_02495,rplS,50S ribosomal protein L19
+2667428,A,T,SNP,ECB_02498,rpsP,30S ribosomal protein S16
+2674244,G,A,SNP,ECB_02504,recN,recombination and repair protein
+2693113,GTTCTTCTTCTTC,GTTCTTCTTC,indel,ECB_02525,stpA,DNA binding protein; nucleoid-associated
+2697224,T,C,SNP,ECB_02531,nrdE,ribonucleotide-diphosphate reductase alpha subunit
+2703592,G,A,SNP,ECB_02536,ygaXY,predicted transporter
+2706032,G,A,SNP,ECB_02539,emrR,DNA-binding transcriptional repressor of microcin B17 synthesis and multidrug efflux
+2709839,T,C,SNP,ECB_02543,gshA,glutamate-cysteine ligase
+2716283,G,C,SNP,ECB_02547,alaS,alanyl-tRNA synthetase
+2723460,C,T,SNP,,,
+2724782,T,C,SNP,ECB_02558,gutQ,predicted phosphosugar-binding protein
+2726933,G,A,SNP,ECB_02559,ygaA,anaerobic nitric oxide reductase transcription regulator
+2729399,G,A,SNP,ECB_02561,ygbD,nitric oxide reductase
+2740297,G,A,SNP,ECB_02571,hycE,hydrogenase 3; large subunit
+2747391,G,A,SNP,ECB_02579,hypD,HypD
+2749219,G,A,SNP,ECB_02581,fhlA,DNA-binding transcriptional activator
+2753451,G,A,SNP,ECB_02583,mutS,DNA mismatch repair protein
+2753768,C,T,SNP,ECB_02583,mutS,DNA mismatch repair protein
+2769294,T,C,SNP,ECB_02601,cysN,sulfate adenylyltransferase subunit 1
+2769581,T,C,SNP,ECB_02601,cysN,sulfate adenylyltransferase subunit 1
+2771282,G,A,SNP,,,
+2773986,TCCCCCCC,TCCCCCCCC,indel,ECB_02604,insL-5,putative transposase insL for insertion sequence IS186
+2780858,A,G,SNP,ECB_02610,ygcM,6-pyruvoyl tetrahydrobiopterin synthase (PTPS)
+2781436,G,A,SNP,ECB_02611,ygcN,predicted oxidoreductase with FAD/NAD(P)-binding domain
+2781587,T,C,SNP,ECB_02611,ygcN,predicted oxidoreductase with FAD/NAD(P)-binding domain
+2787379,T,C,SNP,ECB_02617,ygcU,predicted FAD containing dehydrogenase
+2788797,CAAAAAAAAA,CAAAAAAAAAA,indel,,,
+2789588,A,G,SNP,ECB_02619,yqcE,predicted transporter
+2790151,A,G,SNP,ECB_02619,yqcE,predicted transporter
+2790343,G,A,SNP,ECB_02619,yqcE,predicted transporter
+2812552,G,A,SNP,ECB_02636,yqcB,tRNA pseudouridine synthase
+2812878,C,T,SNP,ECB_02637,yqcC,hypothetical protein
+2820506,A,G,SNP,ECB_02643,xni,exonuclease IX
+2824735,TCCCCCC,TCCCCCCC,indel,ECB_02649,ECB_02649,L-ribulokinase AraB-like protein
+2828591,T,C,SNP,ECB_02652,ECB_02652,conserved hypothetical protein
+2830053,C,T,SNP,,,
+2843036,G,A,SNP,ECB_02665,amiC,N-acetylmuramoyl-L-alanine amidase
+2853806,A,G,SNP,ECB_02670,recC,exonuclease V (RecBCD complex); gamma chain
+2867523,GCCCCCC,GCCCCCCC,indel,ECB_02683,ygeD,predicted inner membrane protein
+2870212,T,C,SNP,ECB_02684,aas,2-acyl-glycerophospho-ethanolamine acyltransferase
+2923043,G,A,SNP,ECB_02724,recJ,ssDNA exonuclease; 5' -> 3'-specific
+2932058,C,T,SNP,ECB_02735,gcvP,glycine dehydrogenase
+2935321,T,C,SNP,,,
+2937844,G,A,SNP,ECB_02738,visC,hypothetical protein
+2937968,T,C,SNP,ECB_02738,visC,hypothetical protein
+2938800,A,G,SNP,ECB_02739,ubiH,2-octaprenyl-6-methoxyphenyl hydroxylase
+2957538,G,A,SNP,ECB_02757,pgk,phosphoglycerate kinase
+2959717,G,A,SNP,,,
+2977018,G,A,SNP,ECB_02776,yggJ,hypothetical protein
+2989622,GAA,GA,indel,ECB_02791,mutY,adenine DNA glycosylase
+2999330,G,A,SNP,,,
+3001543,T,C,SNP,ECB_02800,flu,antigen 43 (Ag43) phase-variable biofilm formation autotransporter
+3003744,C,T,SNP,ECB_02801,yeeR,predicted membrane protein
+3036875,G,A,SNP,ECB_02837,ECB_02837,hypothetical type II secretion protein GspE
+3037295,A,G,SNP,ECB_02838,ECB_02838,GspD; hypothetical type II secretion protein
+3038245,T,C,SNP,ECB_02838,ECB_02838,GspD; hypothetical type II secretion protein
+3045831,G,A,SNP,ECB_02842,yghJ,predicted inner membrane lipoprotein
+3050407,G,A,SNP,ECB_02844,glcB,malate synthase
+3051321,G,A,SNP,ECB_02846,glcF,glycolate oxidase iron-sulfur subunit
+3052305,AGCGCGCGCGCG,AGCGCGCGCG,indel,ECB_02846,glcF,glycolate oxidase iron-sulfur subunit
+3054123,A,G,SNP,ECB_02848,glcD,glycolate oxidase subunit; FAD-linked
+3055043,T,C,SNP,,,
+3058629,T,C,SNP,ECB_02851,ECB_02851,putative saframycin Mx1 synthetase B
+3061822,T,C,SNP,ECB_02855,ECB_02855,conserved hypothetical protein
+3061923,T,C,SNP,ECB_02855,ECB_02855,conserved hypothetical protein
+3069644,T,C,SNP,ECB_02863,pitB,phosphate transporter
+3072845,T,C,SNP,ECB_02865,yghU,predicted S-transferase
+3079331,G,A,SNP,,,
+3088148,G,A,SNP,ECB_02882,yghB,conserved inner membrane protein
+3088253,T,C,SNP,ECB_02882,yghB,conserved inner membrane protein
+3088370,TAAAAAAAAA,TAAAAAAAA,indel,ECB_02882,yghB,conserved inner membrane protein
+3091899,A,G,SNP,ECB_02886,yqhG,hypothetical protein
+3098931,C,A,SNP,ECB_02891,parC,DNA topoisomerase IV subunit A
+3104029,G,A,SNP,ECB_02897,ygiX,DNA-binding response regulator in two-component regulatory system with QseC
+3105821,G,A,SNP,ECB_02898,ygiY,sensory histidine kinase in two-component regulatory system with QseB
+3111675,GCCCCCC,GCCCCCCC,indel,ECB_02906,yqiE,ADP-ribose pyrophosphatase
+3112821,G,A,SNP,ECB_02907,tolC,outer membrane channel precursor protein
+3115240,A,G,SNP,ECB_02910,ygiC,predicted enzyme
+3115913,G,A,SNP,ECB_02911,ygiD,predicted dioxygenase
+3117097,G,A,SNP,ECB_02912,ygiE,zinc transporter ZupT
+3117473,T,A,SNP,ECB_02912,ygiE,zinc transporter ZupT
+3127663,C,T,SNP,,,
+3130508,G,A,SNP,ECB_02923,glnE,fused deadenylyltransferase/adenylyltransferase for glutamine synthetase
+3132910,G,A,SNP,ECB_02924,ygiF,predicted adenylate cyclase
+3135301,T,C,SNP,ECB_02926,cca,fused tRNA nucleotidyl transferase/2'3'-cyclic phosphodiesterase/2'nucleotidase and phosphatase
+3136451,A,G,SNP,ECB_02927,uppP,undecaprenyl pyrophosphate phosphatase
+3139252,C,A,SNP,,,
+3145072,T,C,SNP,ECB_02936,dnaG,DNA primase
+3150088,A,G,SNP,ECB_02940,yqjI,predicted transcriptional regulator
+3153250,G,A,SNP,ECB_02942,ygjG,putrescine:2-oxoglutaric acid aminotransferase; PLP-dependent
+3153751,G,A,SNP,ECB_02943,ygjH,hypothetical protein
+3153996,T,C,SNP,ECB_02943,ygjH,hypothetical protein
+3174372,G,A,SNP,ECB_02959,ygjV,conserved inner membrane protein
+3199162,T,C,SNP,ECB_02985,tdcA,DNA-binding transcriptional activator
+3206530,T,C,SNP,ECB_02992,garP,predicted (D)-galactarate transporter
+3215725,A,G,SNP,ECB_03001,agaF,putative phosphotransferase system enzyme subunit (N-acetyl-galactosamine/galactosamine PTS system enzyme IIA component)
+3216436,T,C,SNP,ECB_03002,agaA,N-acetylgalactosamine-6-phosphate deacetylase
+3240003,T,C,SNP,ECB_03028,mtr,tryptophan transporter of high affinity
+3240040,GCCCCCCC,GCCCCCC,indel,ECB_03028,mtr,tryptophan transporter of high affinity
+3247026,T,C,SNP,,,
+3248428,CAAAAAA,CAAAAA,indel,,,
+3259432,A,G,SNP,ECB_03042,folP,7;8-dihydropteroate synthase
+3260564,GTTTCGCTTTCGCT,GTTTCGCT,indel,ECB_03043,hflB,protease; ATP-dependent zinc-metallo
+3264188,C,T,SNP,,,
+3267036,T,C,SNP,ECB_03049,yhbE,conserved inner membrane protein
+3269750,A,G,SNP,ECB_03052,ispB,octaprenyl diphosphate synthase
+3272579,G,A,SNP,ECB_03057,yrbC,predicted ABC-type organic solvent transporter
+3272938,T,C,SNP,ECB_03057,yrbC,predicted ABC-type organic solvent transporter
+3282260,T,C,SNP,ECB_03069,ptsN,sugar-specific enzyme IIA component of PTS
+3286879,T,C,SNP,ECB_03075,arcB,hybrid sensory histidine kinase in two-component regulatory system with ArcA
+3288025,T,A,SNP,ECB_03075,arcB,hybrid sensory histidine kinase in two-component regulatory system with ArcA
+3289930,T,C,SNP,ECB_03077,gltB,glutamate synthase; large subunit
+3290802,T,C,SNP,ECB_03077,gltB,glutamate synthase; large subunit
+3297368,C,T,SNP,ECB_03081,yhcH,hypothetical protein
+3298558,C,T,SNP,ECB_03083,nanE,predicted N-acetylmannosamine-6-P epimerase
+3313854,A,G,SNP,ECB_03099,yhcO,predicted barnase inhibitor
+3316561,T,C,SNP,ECB_03101,yhcQ,p-hydroxybenzoic acid efflux system component
+3317082,G,A,SNP,ECB_03102,yhcR,membrane protein of efflux system
+3322942,T,C,SNP,ECB_03105,yhdP,conserved membrane protein; predicted transporter
+3333272,A,G,SNP,,,
+3339313,A,C,SNP,ECB_03119,fis,DNA-binding protein Fis
+3339654,C,T,SNP,ECB_03120,yhdJ,predicted methyltransferase
+3344290,T,C,SNP,ECB_03124,acrF,multidrug efflux system protein
+3345160,A,G,SNP,ECB_03124,acrF,multidrug efflux system protein
+3351577,A,G,SNP,,,
+3360621,T,C,SNP,ECB_03136,smf,hypothetical protein
+3360893,GCCCCCC,GCCCCCCC,indel,ECB_03136,smf,hypothetical protein
+3373583,C,T,SNP,ECB_03156,rplF,50S ribosomal protein L6
+3379886,G,A,SNP,ECB_03170,rplD,50S ribosomal protein L4
+3384702,GCCCCCC,GCCCCCCCCC,indel,ECB_03176,gspD,general secretory pathway component; cryptic
+3387944,G,A,SNP,ECB_03178,gspF,general secretory pathway component; cryptic
+3395533,A,G,SNP,ECB_03189,chiA,periplasmic endochitinase
+3401754,C,A,SNP,ECB_03192,rpsG,30S ribosomal protein S7
+3402257,G,A,SNP,ECB_03193,rpsL,30S ribosomal protein S12
+3404346,GAAAAAAAA,GAAAAAAA,indel,,,
+3410836,G,A,SNP,ECB_03203,yheS,fused predicted transporter subunits of ABC superfamily: ATP-binding components
+3411327,G,A,SNP,ECB_03204,yheT,predicted hydrolase
+3411987,TCCCCCC,TCCCCCCC,indel,ECB_03204,yheT,predicted hydrolase
+3430620,C,T,SNP,ECB_03223,frlC,predicted isomerase
+3431058,C,T,SNP,ECB_03223,frlC,predicted isomerase
+3436387,T,C,SNP,,,
+3441172,A,G,SNP,,,
+3442743,G,A,SNP,ECB_03237,gph,phosphoglycolate phosphatase
+3453758,G,A,SNP,ECB_03248,mrcA,fused penicillin-binding protein 1a: murein transglycosylase/murein transpeptidase
+3459613,A,T,SNP,ECB_03254,yhgE,predicted inner membrane protein
+3463900,C,T,SNP,ECB_03256,envZ,osmolarity sensor protein
+3465205,G,T,SNP,ECB_03257,ompR,osmolarity response regulator
+3474014,T,C,SNP,ECB_03265,yhgH,gluconate periplasmic binding protein with phosphoribosyltransferase domain; GNT I system
+3480466,C,T,SNP,ECB_03269,malP,maltodextrin phosphorylase
+3481820,A,G,SNP,ECB_03270,malT,transcriptional regulator MalT
+3483302,G,A,SNP,ECB_03270,malT,transcriptional regulator MalT
+3484278,C,A,SNP,ECB_03270,malT,transcriptional regulator MalT
+3485103,G,A,SNP,ECB_03271,rtcA,RNA 3'-terminal-phosphate cyclase
+3488669,A,C,SNP,ECB_03274,glpR,DNA-binding transcriptional repressor
+3491881,G,A,SNP,ECB_03277,glpD,sn-glycerol-3-phosphate dehydrogenase; aerobic; FAD/NAD(P)-binding
+3499794,A,G,SNP,ECB_03282,glgC,glucose-1-phosphate adenylyltransferase
+3500884,A,G,SNP,ECB_03283,glgX,glycogen debranching enzyme
+3507565,T,C,SNP,ECB_03287,gntU,gluconate transporter; low affinity GNT 1 system
+3516348,C,T,SNP,ECB_03296,ggt,gamma-glutamyltranspeptidase periplasmic precursor
+3536603,G,A,SNP,ECB_03317,yhhN,conserved inner membrane protein
+3541351,T,C,SNP,ECB_03322,yhhS,predicted transporter
+3549957,A,G,SNP,ECB_03331,rhsB,rhsB element core protein RshB
+3549960,T,C,SNP,ECB_03331,rhsB,rhsB element core protein RshB
+3550005,G,A,SNP,ECB_03331,rhsB,rhsB element core protein RshB
+3550032,G,C,SNP,ECB_03331,rhsB,rhsB element core protein RshB
+3559835,A,G,SNP,ECB_03336,yhiH,fused ribosome-associated ATPase: ATP-binding protein/ATP-binding protein/predicted membrane protein
+3573006,G,A,SNP,ECB_03345,yhiP,predicted transporter
+3573640,G,A,SNP,ECB_03346,yhiQ,predicted SAM-dependent methyltransferase
+3575602,G,A,SNP,ECB_03347,prlC,oligopeptidase A
+3598029,GCCCCCC,GCCCCCCC,indel,ECB_03366,yhjA,predicted cytochrome C peroxidase
+3602703,G,A,SNP,ECB_03369,yhjC,predicted DNA-binding transcriptional regulator
+3612959,C,T,SNP,,,
+3613010,G,A,SNP,,,
+3616490,C,T,SNP,ECB_03378,bcsC,cellulose synthase subunit
+3624172,ACCCCCC,ACCCCCCCC,indel,ECB_03381,yhjO,cellulose synthase; catalytic subunit
+3635762,T,C,SNP,ECB_03394,dppB,dipeptide transporter
+3651129,G,A,SNP,,,
+3660304,T,C,SNP,ECB_03417,xylA,xylose isomerase
+3675292,G,A,SNP,ECB_03430,yiaN,predicted transporter
+3686883,A,G,SNP,ECB_03440,yiaU,predicted DNA-binding transcriptional regulator
+3688320,G,A,SNP,ECB_03441,yiaV,membrane fusion protein (MFP) component of efflux pump; signal anchor
+3693509,T,C,SNP,ECB_03445,selB,selenocysteinyl-tRNA-specific translation factor
+3715587,TGGGGGG,TGGGGGGG,indel,ECB_03460,ECB_03460,putative adhesin
+3754155,CAAAAAAAA,CAAAAAAA,indel,,,
+3758443,C,T,SNP,ECB_03504,yicF,NAD-dependent DNA ligase LigB
+3771026,T,C,SNP,ECB_03513,yicH,hypothetical protein
+3790391,T,C,SNP,ECB_03531,ECB_03531,hypothetical protein
+3793199,C,T,SNP,ECB_03536,insI,IS30 transposase
+3800073,A,G,SNP,,,
+3814755,G,A,SNP,ECB_03557,emrD,multidrug efflux system protein
+3817441,G,A,SNP,ECB_03562,yidJ,predicted sulfatase/phosphatase
+3818588,C,T,SNP,ECB_03563,yidK,predicted transporter
+3819257,G,A,SNP,ECB_03563,yidK,predicted transporter
+3822371,G,A,SNP,ECB_03565,glvG,predicted 6-phospho-beta-glucosidase
+3827368,A,G,SNP,,,
+3837268,G,A,SNP,ECB_03580,yidA,predicted hydrolase
+3841457,G,A,SNP,ECB_03583,recF,recombination protein F
+3845230,C,T,SNP,ECB_03588,yidD,hypothetical protein
+3850177,GA,G,indel,ECB_03592,tnaA,tryptophanase/L-cysteine desulfhydrase; PLP-dependent
+3862134,G,A,SNP,ECB_03604,yieC,carbohydrate-specific outer membrane porin; cryptic
+3864940,G,A,SNP,ECB_03606,bglF,fused beta-glucoside-specific PTS enzymes: IIA component/IIB component/IIC component
+3865084,G,A,SNP,ECB_03606,bglF,fused beta-glucoside-specific PTS enzymes: IIA component/IIB component/IIC component
+3866570,T,C,SNP,ECB_03607,bglG,transcriptional antiterminator of the bgl operon
+3867544,A,G,SNP,ECB_03608,phoU,negative regulator of PhoR/PhoB two-component regulator
+3869813,G,A,SNP,ECB_03611,pstC,phosphate transporter subunit
+3872302,G,A,SNP,ECB_03613,glmS,D-fructose-6-phosphate amidotransferase
+3874844,G,A,SNP,ECB_03614,glmU,bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase
+3876298,T,C,SNP,ECB_03615,atpC,F0F1 ATP synthase subunit epsilon
+3876316,T,C,SNP,ECB_03615,atpC,F0F1 ATP synthase subunit epsilon
+3881184,T,C,SNP,ECB_03620,atpF,F0F1 ATP synthase subunit B
+3882675,G,C,SNP,ECB_03623,atpI,F0F1 ATP synthase subunit I
+3887330,C,T,SNP,ECB_03627,asnC,DNA-binding transcriptional dual regulator
+3887630,C,T,SNP,ECB_03628,asnA,asparagine synthetase AsnA
+3889768,A,G,SNP,ECB_03629,yieM,predicted von Willibrand factor containing protein
+3891537,AGGGGGGG,AGGGGG,indel,,,
+3892335,C,T,SNP,ECB_03631,kup,potassium transporter
+3893548,CCA,C,indel,,,
+3903693,G,A,SNP,,,
+3909807,G,T,SNP,,,
+3920984,C,T,SNP,ECB_03652,ilvC,ketol-acid reductoisomerase
+3945856,C,T,SNP,ECB_03675,aslB,predicted regulator of arylsulfatase activity
+3947416,A,G,SNP,ECB_03676,aslA,acrylsulfatase-like enzyme
+3948303,CG,C,indel,,,
+3952766,T,C,SNP,,,
+4004862,A,G,SNP,ECB_03734,ubiD,3-octaprenyl-4-hydroxybenzoate decarboxylase
+4022380,GTTTTTTTT,GTTTTTTTTT,indel,,,
+4038529,GTTTTTTTTT,GTTTTTTTT,indel,,,
+4046586,T,A,SNP,ECB_03763,yihQ,alpha-glucosidase
+4048980,C,T,SNP,ECB_03765,yihS,predicted glucosamine isomerase
+4100183,A,G,SNP,ECB_03816,hslU,ATP-dependent protease ATP-binding subunit
+4107018,T,A,SNP,ECB_03822,ECB_03822,putative outer membrane lipoprotein
+4134227,C,T,SNP,ECB_03842,argE,acetylornithine deacetylase
+4154522,A,G,SNP,ECB_03855,coaA,pantothenate kinase
+4163775,C,T,SNP,ECB_03863,rpoB,DNA-directed RNA polymerase subunit beta
+4164379,A,G,SNP,ECB_03863,rpoB,DNA-directed RNA polymerase subunit beta
+4165619,G,A,SNP,ECB_03864,rpoC,DNA-directed RNA polymerase subunit beta'
+4180200,T,G,SNP,ECB_03878,yjaH,hypothetical protein
+4196682,C,A,SNP,ECB_03887,aceA,isocitrate lyase
+4199326,A,G,SNP,ECB_03888,aceK,bifunctional isocitrate dehydrogenase kinase/phosphatase protein
+4201958,A,C,SNP,ECB_03890,iclR,DNA-binding transcriptional repressor
+4207843,G,A,SNP,ECB_03892,yjbB,predicted transporter
+4211840,C,A,SNP,ECB_03896,lysC,aspartate kinase III
+4212514,T,C,SNP,,,
+4212600,G,A,SNP,,,
+4216922,G,T,SNP,ECB_03901,yjbH,predicted porin
+4221712,G,A,SNP,ECB_03904,malG,maltose transporter subunit
+4227623,A,G,SNP,ECB_03908,lamB,maltoporin precursor
+4234851,T,C,SNP,ECB_03913,plsB,glycerol-3-phosphate acyltransferase
+4245184,C,T,SNP,ECB_03925,alr,alanine racemase
+4248049,T,C,SNP,,,
+4250292,C,T,SNP,ECB_03930,uvrA,excinuclease ABC subunit A
+4265633,G,A,SNP,ECB_03941,acs,acetyl-coenzyme A synthetase
+4286515,C,T,SNP,ECB_03956,alsK,D-allose kinase
+4342010,A,G,SNP,ECB_04005,yjdC,predicted transcriptional regulator
+4347725,C,T,SNP,ECB_04010,fxsA,inner membrane protein
+4347803,A,G,SNP,ECB_04010,fxsA,inner membrane protein
+4349281,ATTTTTTTT,ATTTTTTT,indel,,,
+4356652,G,A,SNP,ECB_04022,ampC,beta-lactamase/D-alanine carboxypeptidase
+4363338,C,A,SNP,ECB_04028,yjeM,predicted transporter
+4377265,A,G,SNP,ECB_04037,mutL,DNA mismatch repair protein
+4380317,A,G,SNP,ECB_04041,hflK,modulator for HflB protease specific for phage lambda cII repressor
+4380609,C,T,SNP,ECB_04041,hflK,modulator for HflB protease specific for phage lambda cII repressor
+4382294,C,T,SNP,ECB_04042,hflC,modulator for HflB protease specific for phage lambda cII repressor
+4384556,C,T,SNP,ECB_04045,yjeB,predicted DNA-binding transcriptional regulator
+4392683,ACCCC,ACCCCC,indel,ECB_04054,aidB,isovaleryl CoA dehydrogenase
+4423016,C,T,SNP,ECB_04087,ytfJ,predicted transcriptional regulator
+4423593,G,T,SNP,,,
+4424649,T,C,SNP,ECB_04089,ytfL,predicted inner membrane protein
+4429654,G,A,SNP,ECB_04092,ytfN,hypothetical protein
+4431393,TGG,T,indel,ECB_04092,ytfN,hypothetical protein
+4433347,A,G,SNP,ECB_04096,ytfQ,predicted sugar transporter subunit: periplasmic-binding component of ABC superfamily
+4439519,A,G,SNP,ECB_04101,mpl,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl- meso-diaminopimelate ligase
+4461084,G,A,SNP,ECB_04120,argI,ornithine carbamoyltransferase 1
+4462040,C,T,SNP,,,
+4471799,TCCCCCCC,TCCCCCCCC,indel,ECB_04129,yjgR,predicted ATPase
+4472216,C,T,SNP,ECB_04129,yjgR,predicted ATPase
+4475804,AGGGGGGG,AGGGGGGGG,indel,,,
+4486277,C,T,SNP,ECB_04141,yjhB,predicted transporter
+4491013,A,G,SNP,ECB_04148,ECB_04148,secondary glycine betaine transporter BetU
+4498157,G,A,SNP,ECB_04155,fecC,iron-dicitrate transporter subunit
+4498856,T,C,SNP,ECB_04156,fecB,iron-dicitrate transporter subunit
+4503582,T,C,SNP,ECB_04160,insA-25,IS1 protein InsA
+4509290,C,T,SNP,ECB_04169,sgcC,predicted phosphotransferase enzyme IIC component
+4588672,A,G,SNP,ECB_04236,mdoB,phosphoglycerol transferase I
+4593186,G,A,SNP,ECB_04242,yjjQ,predicted DNA-binding transcriptional regulator
+4603391,C,T,SNP,ECB_04254,yjjV,predicted DNase
+4603678,A,G,SNP,,,
+4603737,T,C,SNP,,,
+4604220,G,A,SNP,ECB_04255,yjjW,predicted pyruvate formate lyase activating enzyme
+4604577,G,C,SNP,ECB_04255,yjjW,predicted pyruvate formate lyase activating enzyme
+4613668,C,T,SNP,ECB_04264,serB,3-phosphoserine phosphatase
+4616538,A,C,SNP,ECB_04266,nadR,nicotinamide-nucleotide adenylyltransferase
+4626487,C,T,SNP,,,
+4629225,C,T,SNP,ECB_04279,lasT,predicted rRNA methyltransferase
